@@ -1,0 +1,10 @@
+-- گوڕینا کلیلێ و ناسناما تێدا ب ناڤێ تە و ماوەیێ 250 ڕۆژان
+local UserInfo = {
+    KeyName = "@YUSEEF_SURCHI",
+    DurationDays = 250,
+    ExpiryTime = os.time() + (250 * 24 * 60 * 60), -- حیسابکرنا 250 ڕۆژان ب دەمژمێر و چرکە
+    Status = "Active"
+}
+
+print("کلیل سەرکەفتنە هاتە دانان بۆ: " .. UserInfo.KeyName)
+print("ماوەیێ مایی: " .. UserInfo.DurationDays .. " ڕۆژ")
